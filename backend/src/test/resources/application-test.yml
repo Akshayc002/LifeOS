@@ -1,0 +1,3 @@
+lifeos:
+  storage:
+    health-check-enabled: false
